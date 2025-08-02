@@ -1,0 +1,147 @@
+/* General Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body */
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: #f0f4f8;
+  color: #333;
+  padding: 20px;
+}
+
+/* Main container */
+.app-container {
+  max-width: 700px;
+  margin: auto;
+  text-align: center;
+  padding: 10px;
+}
+
+/* Form styling */
+.feedback-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 30px;
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.05);
+}
+
+.feedback-form input,
+.feedback-form textarea {
+  padding: 12px;
+  font-size: 16px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  width: 100%;
+  resize: none;
+}
+
+.feedback-form button {
+  background: #007bff;
+  color: white;
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background 0.3s ease;
+}
+
+.feedback-form button:hover {
+  background: #0056b3;
+}
+
+/* Feedback List */
+.feedback-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* Feedback Card */
+.feedback-card {
+  background: white;
+  padding: 15px 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  text-align: left;
+  transition: transform 0.3s ease;
+}
+
+.feedback-card:hover {
+  transform: scale(1.01);
+}
+
+.feedback-card.liked {
+  border-left: 6px solid green;
+  background: #e9f7ef;
+}
+
+.feedback-card.disliked {
+  border-left: 6px solid red;
+  background: #fdecea;
+}
+
+.feedback-card h3 {
+  margin-bottom: 8px;
+  font-size: 1.1rem;
+  color: #222;
+}
+
+.feedback-card p {
+  margin-bottom: 12px;
+  line-height: 1.5;
+}
+
+/* Actions (Buttons) */
+.actions {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.actions button {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 18px;
+  transition: transform 0.2s ease;
+}
+
+.actions button:hover {
+  transform: scale(1.2);
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+  .feedback-form,
+  .feedback-card {
+    padding: 15px;
+  }
+
+  .actions {
+    justify-content: center;
+    gap: 20px;
+  }
+
+  .feedback-card h3 {
+    font-size: 1rem;
+  }
+
+  .feedback-card p {
+    font-size: 0.95rem;
+  }
+
+  .feedback-form input,
+  .feedback-form textarea {
+    font-size: 15px;
+  }
+}
